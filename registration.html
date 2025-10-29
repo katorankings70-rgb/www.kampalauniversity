@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Portal - Kampala University Masaka</title>
+    <link rel="stylesheet" href="ku.css">
+    <link rel="stylesheet" href="all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>KAMPALA UNIVERSITY MASAKA</h1>
+                    <span>THE MIGHTY CAMPUS</span>
+                </div>
+            </div>
+            <nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#courses">Courses</a></li>
+                    <li><a href="index.html#intakes">Intakes</a></li>
+                    <li><a href="index.html#fees">Fees Structure</a></li>
+                    <li><a href="registration.html">Registration</a></li>
+                    <li><a href="e-library.html">E-Library</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Student Registration Portal</h2>
+            <p>Complete your registration for Kampala University Masaka</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Registration Form</h2>
+                <p>Please fill in all required fields to complete your registration</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="registrationForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="program">Select Program *</label>
+                            <select id="program" class="form-control" required>
+                                <option value="">-- Select a Program --</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="business-admin">Business Administration</option>
+                                <option value="arts-education">Arts with Education</option>
+                                <option value="sciences-education">Sciences with Education</option>
+                                <option value="tourism">Tourism</option>
+                                <option value="ict-education">ICT with Education</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="intake">Select Intake *</label>
+                            <select id="intake" class="form-control" required>
+                                <option value="">-- Select an Intake --</option>
+                                <option value="january">January Intake</option>
+                                <option value="march">March Intake</option>
+                                <option value="august">August Intake</option>
+                                <option value="december">December Intake</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label>Gender *</label>
+                            <div class="radio-group">
+                                <label class="custom-radio">
+                                    <input type="radio" name="gender" value="male" required>
+                                    <span class="radio-checkmark"></span>
+                                    Male
+                                </label>
+                                <label class="custom-radio">
+                                    <input type="radio" name="gender" value="female" required>
+                                    <span class="radio-checkmark"></span>
+                                    Female
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="address">Address *</label>
+                            <textarea id="address" class="form-control" rows="3" required></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="reset" class="btn btn-secondary">Reset</button>
+                        <button type="submit" class="btn btn-primary">Submit Registration</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Kampala University Masaka</h3>
+                <p>Committed to excellence in education, research, and community service since 1996.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="index.html#courses"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                    <li><a href="index.html#intakes"><i class="fas fa-chevron-right"></i> Intakes</a></li>
+                    <li><a href="index.html#fees"><i class="fas fa-chevron-right"></i> Fees Structure</a></li>
+                    <li><a href="registration.html"><i class="fas fa-chevron-right"></i> Registration</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Help Center</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Kampala University Masaka. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Registration submitted successfully! We will contact you shortly.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
